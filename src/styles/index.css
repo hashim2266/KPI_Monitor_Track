@@ -1,0 +1,7 @@
+@import "./fonts.css";
+@import "./tailwind.css";
+@import "./theme.css";
+body {
+  background-color: #030805; /* executive emerald background */
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}

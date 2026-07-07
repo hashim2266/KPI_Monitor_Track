@@ -1,0 +1,8 @@
+@import "tailwindcss" source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+@import "tw-animate-css";
+
+body {
+  background-color: #030805; /* executive emerald background */
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
